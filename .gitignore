@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Виртуальные окружения ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Переменные окружения ---
+.env
+.env.*
+
+# --- Кэш Lean 4 ---
+.lake/
+lake-packages/
+lake-manifest.json
+*.olean
+*.ilean
+*.ilean.server
+
+# --- IDE / редакторы ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+
+# --- Временные файлы офисных пакетов ---
+.~lock.*#
+~$*.docx
